@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.keieiart.com/</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://www.keieiart.com/projectF/</loc>
@@ -15,5 +15,13 @@
   <url>
     <loc>https://www.keieiart.com/izu-map/</loc>
     <lastmod>2026-08-15</lastmod>
+  </url>
+  <url>
+    <loc>https://www.keieiart.com/zemi/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://www.keieiart.com/gakusei-boshu/</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>
